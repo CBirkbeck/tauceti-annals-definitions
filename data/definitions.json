@@ -10,8 +10,8 @@
   "footer": [
    "The mapping was compiled by an AI agent from the roadmap texts and checked against them. Each status is a judgement about what a text specifies; the roadmap text is the authority."
   ],
-  "read_at": "2026-11-29T05:17:06Z",
-  "main_commit": "41e35ffd1",
+  "read_at": "2026-11-29T12:17:08Z",
+  "main_commit": "67255e276",
   "roadmap_repo": "https://github.com/TauCetiProject/TauCetiRoadmap",
   "census_repo": "https://github.com/TauCetiProject/AnnalsDefinitions"
  },
@@ -400,11 +400,10 @@
   },
   "HochschildHomologyAndHKR": {
    "folder": "HochschildHomologyAndHKR",
-   "state": "pr",
-   "pr": 2447,
+   "state": "main",
    "title": "Hochschild homology and the Hochschild–Kostant–Rosenberg theorem",
    "description": "Builds Hochschild homology and cohomology of an associative algebra over a commutative ring with coefficients in a bimodule: the complexes and their normalisation, the low degrees, the bar resolution with the comparison to Ext and Tor, and the cup product. Its main result is the cohomological Hochschild–Kostant–Rosenberg theorem, which identifies the Hochschild cohomology of an algebra that is smooth and projective over the base ring with its polyvector fields; polynomial algebras are computed by the Koszul resolution.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2447"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HochschildHomologyAndHKR"
   },
   "HyperbolicDynamicsAndThermodynamicFormalism": {
    "folder": "HyperbolicDynamicsAndThermodynamicFormalism",
@@ -1200,7 +1199,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr",
+   "status": "main",
    "library_verified": true,
    "library_refs": [
     {

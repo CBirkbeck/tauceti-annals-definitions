@@ -104,11 +104,11 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 <p class="lede">A list of 100 definitions has been drawn up as what is needed to state the main theorems of recent papers in the Annals of Mathematics. This page says, for each of them, which Tau Ceti roadmap specifies it and where in that roadmap to look. Tau Ceti is a Lean 4 library built on Mathlib; its work is planned in roadmaps, each one a folder holding the mathematical specification of a theory, written in layers.</p>
 <p class="lede">The first view goes through the definitions by area. The second lists every roadmap that appears, with a short description and the definitions it covers. Layer and section names are those of the roadmap texts on the date below.</p>
 <p class="lede">A definition is listed as already formalised only when every part of it has been checked in the source of Tau Ceti or Mathlib; at present none is. Where part of a definition is in the library, a note under it says exactly which part and names the files it was checked in. Such notes are shown only after that check.</p>
-<p class="meta">Data read on 29 November 2026, 05:17 UTC. 100 definitions, 114 roadmaps. Of the statuses below, 6 hold only in part.</p>
+<p class="meta">Data read on 29 November 2026, 12:17 UTC. 100 definitions, 114 roadmaps. Of the statuses below, 6 hold only in part.</p>
 <ul class="counts" aria-label="Definitions by status">
 <li><button type="button" class="s-library" data-status="library" aria-pressed="false" title="Already formalised in tau ceti or in mathlib"><b>0</b> In the library or Mathlib</button></li>
-<li><button type="button" class="s-main" data-status="main" aria-pressed="false" title="Specified in a roadmap that is on the main branch"><b>90</b> On main</button></li>
-<li><button type="button" class="s-pr" data-status="pr" aria-pressed="false" title="Specified in a roadmap that is in an open pull request"><b>7</b> Open pull request</button></li>
+<li><button type="button" class="s-main" data-status="main" aria-pressed="false" title="Specified in a roadmap that is on the main branch"><b>91</b> On main</button></li>
+<li><button type="button" class="s-pr" data-status="pr" aria-pressed="false" title="Specified in a roadmap that is in an open pull request"><b>6</b> Open pull request</button></li>
 <li><button type="button" class="s-planned" data-status="planned" aria-pressed="false" title="Planned on the job board, with no roadmap text yet"><b>0</b> Planned</button></li>
 <li><button type="button" class="s-none" data-status="none" aria-pressed="false" title="No roadmap specifies it"><b>3</b> Not yet planned</button></li>
 </ul>
@@ -243,13 +243,13 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 </ul>
 <p class="small"><a href="https://github.com/TauCetiProject/AnnalsDefinitions/blob/main/census/009.md">Census page for definition 9</a></p>
 </div></article>
-<article class="def" id="d-10" data-status="pr" data-area="0">
-<header><span class="num">10</span><h4>Hochschild–Kostant–Rosenberg antisymmetrisation map</h4><span class="badge s-pr">Open pull request</span></header>
+<article class="def" id="d-10" data-status="main" data-area="0">
+<header><span class="num">10</span><h4>Hochschild–Kostant–Rosenberg antisymmetrisation map</h4><span class="badge s-main">On main</span></header>
 <div class="body">
 <p class="what">For a commutative algebra R over a commutative ring k in which n! is invertible, the Hochschild–Kostant–Rosenberg map sends a polyvector field D₁ ∧ ⋯ ∧ D<sub>n</sub>, a wedge of derivations of R, to the Hochschild n-cocycle (r₁, …, r<sub>n</sub>) ↦ (1/n!) det(D<sub>j</sub>(r<sub>i</sub>)).</p>
 <p class="first"><span class="lab">Where to look first.</span> HochschildHomologyAndHKR states the map on polyvector fields and the theorem. RefinedTraceMethods has only the homological antisymmetrisation, from differential forms to Hochschild homology.</p>
 <ul class="entries">
-<li><span class="role defines">Defines</span> <a class="rname" href="https://github.com/TauCetiProject/TauCetiRoadmap/pull/2447">HochschildHomologyAndHKR</a> <span class="small">(open pull request #2447; <a href="#r-HochschildHomologyAndHKR">about this roadmap</a>)</span><span class="where">Layer 7, section 7.4 (polyvector fields) and section 7.5 (the determinant cocycle and the HKR maps)</span><span class="note">the theorem that the map induces an isomorphism onto Hochschild cohomology is section 7.6</span></li>
+<li><span class="role defines">Defines</span> <a class="rname" href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HochschildHomologyAndHKR">HochschildHomologyAndHKR</a> <span class="small">(on main; <a href="#r-HochschildHomologyAndHKR">about this roadmap</a>)</span><span class="where">Layer 7, section 7.4 (polyvector fields) and section 7.5 (the determinant cocycle and the HKR maps)</span><span class="note">the theorem that the map induces an isomorphism onto Hochschild cohomology is section 7.6</span></li>
 <li><span class="role related">Related</span> <a class="rname" href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods">RefinedTraceMethods</a> <span class="small">(on main; <a href="#r-RefinedTraceMethods">about this roadmap</a>)</span><span class="where">Layer 1, section 1.9: antisymmetrization and the smooth HKR comparison</span><span class="note">the homological counterpart, from differential forms to Hochschild homology; not the map on polyvector fields</span></li>
 </ul>
 <p class="lib"><span class="lab">What Tau Ceti has.</span> Tau Ceti has the Hochschild coboundary on the multilinear cochains of an algebra with coefficients in a bimodule, with the proof that it squares to zero and that the one-cocycles are the derivations. It has no polyvector fields and no Hochschild–Kostant–Rosenberg map. Checked in: <a href="https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/RingTheory/HochschildCohomology/Coboundary.lean">Hochschild coboundary with bimodule coefficients</a>.</p>
@@ -1780,8 +1780,8 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 <li><a href="#d-80">80. The Néron–Tate (canonical) height on an abelian variety</a> <span class="small">(defines)</span></li>
 <li><a href="#d-87">87. Tate–Shafarevich group of an abelian variety over a number field</a> <span class="small">(uses)</span></li>
 </ul></div></div></article>
-<article class="rm" id="r-HochschildHomologyAndHKR" data-state="pr" data-areas="0">
-<header><h4 class="rname"><a href="https://github.com/TauCetiProject/TauCetiRoadmap/pull/2447">HochschildHomologyAndHKR</a></h4><span class="badge s-pr">Open pull request #2447</span></header>
+<article class="rm" id="r-HochschildHomologyAndHKR" data-state="main" data-areas="0">
+<header><h4 class="rname"><a href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HochschildHomologyAndHKR">HochschildHomologyAndHKR</a></h4><span class="badge s-main">On main</span></header>
 <div class="body">
 <p class="title">Hochschild homology and the Hochschild–Kostant–Rosenberg theorem</p>
 <p class="desc">Builds Hochschild homology and cohomology of an associative algebra over a commutative ring with coefficients in a bimodule: the complexes and their normalisation, the low degrees, the bar resolution with the comparison to Ext and Tor, and the cup product. Its main result is the cohomological Hochschild–Kostant–Rosenberg theorem, which identifies the Hochschild cohomology of an algebra that is smooth and projective over the base ring with its polyvector fields; polynomial algebras are computed by the Koszul resolution.</p>
