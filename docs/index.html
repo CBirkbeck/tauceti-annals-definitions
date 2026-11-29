@@ -104,7 +104,7 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 <p class="lede">A list of 100 definitions has been drawn up as what is needed to state the main theorems of recent papers in the Annals of Mathematics. This page says, for each of them, which Tau Ceti roadmap specifies it and where in that roadmap to look. Tau Ceti is a Lean 4 library built on Mathlib; its work is planned in roadmaps, each one a folder holding the mathematical specification of a theory, written in layers.</p>
 <p class="lede">The first view goes through the definitions by area. The second lists every roadmap that appears, with a short description and the definitions it covers. Layer and section names are those of the roadmap texts on the date below.</p>
 <p class="lede">A definition is listed as already formalised only when every part of it has been checked in the source of Tau Ceti or Mathlib; at present none is. Where part of a definition is in the library, a note under it says exactly which part and names the files it was checked in. Such notes are shown only after that check.</p>
-<p class="meta">Data read on 28 November 2026, 15:17 UTC. 100 definitions, 114 roadmaps. Of the statuses below, 6 hold only in part.</p>
+<p class="meta">Data read on 29 November 2026, 02:17 UTC. 100 definitions, 114 roadmaps. Of the statuses below, 6 hold only in part.</p>
 <ul class="counts" aria-label="Definitions by status">
 <li><button type="button" class="s-library" data-status="library" aria-pressed="false" title="Already formalised in tau ceti or in mathlib"><b>0</b> In the library or Mathlib</button></li>
 <li><button type="button" class="s-main" data-status="main" aria-pressed="false" title="Specified in a roadmap that is on the main branch"><b>82</b> On main</button></li>
@@ -250,7 +250,7 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 <p class="first"><span class="lab">Where to look first.</span> HochschildHomologyAndHKR states the map on polyvector fields and the theorem. RefinedTraceMethods has only the homological antisymmetrisation, from differential forms to Hochschild homology.</p>
 <ul class="entries">
 <li><span class="role defines">Defines</span> <a class="rname" href="https://github.com/TauCetiProject/TauCetiRoadmap/pull/2447">HochschildHomologyAndHKR</a> <span class="small">(open pull request #2447; <a href="#r-HochschildHomologyAndHKR">about this roadmap</a>)</span><span class="where">Layer 7, section 7.4 (polyvector fields) and section 7.5 (the determinant cocycle and the HKR maps)</span><span class="note">the theorem that the map induces an isomorphism onto Hochschild cohomology is section 7.6</span></li>
-<li><span class="role related">Related</span> <a class="rname" href="https://github.com/TauCetiProject/TauCetiRoadmap/pull/1493">RefinedTraceMethods</a> <span class="small">(open pull request #1493; <a href="#r-RefinedTraceMethods">about this roadmap</a>)</span><span class="where">Layer 1, section 1.9: antisymmetrization and the smooth HKR comparison</span><span class="note">the homological counterpart, from differential forms to Hochschild homology; not the map on polyvector fields</span></li>
+<li><span class="role related">Related</span> <a class="rname" href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods">RefinedTraceMethods</a> <span class="small">(on main; <a href="#r-RefinedTraceMethods">about this roadmap</a>)</span><span class="where">Layer 1, section 1.9: antisymmetrization and the smooth HKR comparison</span><span class="note">the homological counterpart, from differential forms to Hochschild homology; not the map on polyvector fields</span></li>
 </ul>
 <p class="lib"><span class="lab">What Tau Ceti has.</span> Tau Ceti has the Hochschild coboundary on the multilinear cochains of an algebra with coefficients in a bimodule, with the proof that it squares to zero and that the one-cocycles are the derivations. It has no polyvector fields and no Hochschild–Kostant–Rosenberg map. Checked in: <a href="https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/RingTheory/HochschildCohomology/Coboundary.lean">Hochschild coboundary with bimodule coefficients</a>.</p>
 <p class="small"><a href="https://github.com/TauCetiProject/AnnalsDefinitions/blob/main/census/010.md">Census page for definition 10</a></p>
@@ -2064,8 +2064,8 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 <div class="covers"><span class="lab">Definitions it covers.</span><ul>
 <li><a href="#d-89">89. ℓ-adic Galois representation with values in the Mumford–Tate group</a> <span class="small">(uses)</span></li>
 </ul></div></div></article>
-<article class="rm" id="r-RefinedTraceMethods" data-state="pr" data-areas="0">
-<header><h4 class="rname"><a href="https://github.com/TauCetiProject/TauCetiRoadmap/pull/1493">RefinedTraceMethods</a></h4><span class="badge s-pr">Open pull request #1493</span></header>
+<article class="rm" id="r-RefinedTraceMethods" data-state="main" data-areas="0">
+<header><h4 class="rname"><a href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods">RefinedTraceMethods</a></h4><span class="badge s-main">On main</span></header>
 <div class="body">
 <p class="title">Refined trace methods</p>
 <p class="desc">Builds cyclic and cyclotomic refinements of Hochschild homology, the cyclotomic trace from K-theory, and the arithmetic filtrations on topological Hochschild homology and its variants. Its comparisons identify these filtrations with prismatic and syntomic cohomology and with q-Hodge complexes.</p>

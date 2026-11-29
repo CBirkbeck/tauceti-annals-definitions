@@ -10,8 +10,8 @@
   "footer": [
    "The mapping was compiled by an AI agent from the roadmap texts and checked against them. Each status is a judgement about what a text specifies; the roadmap text is the authority."
   ],
-  "read_at": "2026-11-28T15:17:03Z",
-  "main_commit": "6a19d1230",
+  "read_at": "2026-11-29T02:17:09Z",
+  "main_commit": "c04168042",
   "roadmap_repo": "https://github.com/TauCetiProject/TauCetiRoadmap",
   "census_repo": "https://github.com/TauCetiProject/AnnalsDefinitions"
  },
@@ -631,11 +631,10 @@
   },
   "RefinedTraceMethods": {
    "folder": "RefinedTraceMethods",
-   "state": "pr",
-   "pr": 1493,
+   "state": "main",
    "title": "Refined trace methods",
    "description": "Builds cyclic and cyclotomic refinements of Hochschild homology, the cyclotomic trace from K-theory, and the arithmetic filtrations on topological Hochschild homology and its variants. Its comparisons identify these filtrations with prismatic and syntomic cohomology and with q-Hodge complexes.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1493"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods"
   },
   "RepresentationTheory/LieGroups": {
    "folder": "RepresentationTheory/LieGroups",
