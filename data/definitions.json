@@ -10,8 +10,8 @@
   "footer": [
    "The mapping was compiled by an AI agent from the roadmap texts and checked against them. Each status is a judgement about what a text specifies; the roadmap text is the authority."
   ],
-  "read_at": "2026-11-29T12:17:08Z",
-  "main_commit": "67255e276",
+  "read_at": "2026-11-29T23:17:09Z",
+  "main_commit": "30bd2323c",
   "roadmap_repo": "https://github.com/TauCetiProject/TauCetiRoadmap",
   "census_repo": "https://github.com/TauCetiProject/AnnalsDefinitions"
  },
@@ -442,11 +442,10 @@
   },
   "LorentzianGeometry": {
    "folder": "LorentzianGeometry",
-   "state": "pr",
-   "pr": 2232,
+   "state": "main",
    "title": "Semi-Riemannian foundations and Lorentzian causality",
    "description": "A first part sets up semi-Riemannian foundations: scalar products of any signature, metrics of limited regularity and their Levi-Civita connection, geodesics, submanifold geometry and Jacobi fields. A second part develops Lorentzian geometry and causality: time orientations and spacetimes, causal curves, null hypersurfaces, global hyperbolicity, Cauchy surfaces and domains of dependence, and the singularity theorems of Hawking and Penrose.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2232"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry"
   },
   "MappingClassGroupsAndCanonicalRepresentations": {
    "folder": "MappingClassGroupsAndCanonicalRepresentations",
@@ -1998,7 +1997,7 @@
     }
    ],
    "in_part": true,
-   "status": "pr"
+   "status": "main"
   },
   {
    "n": 34,
@@ -2572,7 +2571,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr",
+   "status": "main",
    "library_verified": true,
    "library_refs": [
     {
@@ -2617,7 +2616,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr"
+   "status": "main"
   },
   {
    "n": 52,
