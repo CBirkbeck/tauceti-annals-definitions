@@ -10,8 +10,8 @@
   "footer": [
    "The mapping was compiled by an AI agent from the roadmap texts and checked against them. Each status is a judgement about what a text specifies; the roadmap text is the authority."
   ],
-  "read_at": "2026-11-29T04:17:04Z",
-  "main_commit": "fc5a6a2d1",
+  "read_at": "2026-11-29T05:17:06Z",
+  "main_commit": "41e35ffd1",
   "roadmap_repo": "https://github.com/TauCetiProject/TauCetiRoadmap",
   "census_repo": "https://github.com/TauCetiProject/AnnalsDefinitions"
  },
@@ -500,11 +500,10 @@
   },
   "MordellLawrenceVenkateshPartII": {
    "folder": "MordellLawrenceVenkateshPartII",
-   "state": "pr",
-   "pr": 2461,
+   "state": "main",
    "title": "The Mordell conjecture after Lawrence and Venkatesh, part II",
    "description": "Develops the higher-dimensional form of the Lawrence–Venkatesh method, which bounds integral points of a family through p-adic period maps and the Galois representations of its fibres. Its applications are the non-density of integral points in families of projective hypersurfaces and the finiteness, up to translation, of smooth ample hypersurfaces with good reduction in an abelian variety.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2461"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII"
   },
   "NashBlowups": {
    "folder": "NashBlowups",
