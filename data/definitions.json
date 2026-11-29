@@ -10,8 +10,8 @@
   "footer": [
    "The mapping was compiled by an AI agent from the roadmap texts and checked against them. Each status is a judgement about what a text specifies; the roadmap text is the authority."
   ],
-  "read_at": "2026-11-29T02:17:09Z",
-  "main_commit": "c04168042",
+  "read_at": "2026-11-29T04:17:04Z",
+  "main_commit": "fc5a6a2d1",
   "roadmap_repo": "https://github.com/TauCetiProject/TauCetiRoadmap",
   "census_repo": "https://github.com/TauCetiProject/AnnalsDefinitions"
  },
@@ -379,11 +379,10 @@
   },
   "HardSphereDynamicsAndKineticLimits": {
    "folder": "HardSphereDynamicsAndKineticLimits",
-   "state": "pr",
-   "pr": 2448,
+   "state": "main",
    "title": "Hard-sphere dynamics and kinetic limits",
    "description": "Builds the dynamics of finitely many hard spheres in Euclidean space or on a flat torus: elastic collisions, trajectories and, by Alexander's theorem, a measure-preserving flow defined off a null set. On this flow it develops the Liouville equation, marginals and correlation functions, equilibrium ensembles and the Boltzmann collision operator; Lanford's theorem on the Boltzmann–Grad limit is stated, and its law-of-large-numbers consequence is proved.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2448"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits"
   },
   "HeegaardFloer": {
    "folder": "HeegaardFloer",
@@ -409,11 +408,10 @@
   },
   "HyperbolicDynamicsAndThermodynamicFormalism": {
    "folder": "HyperbolicDynamicsAndThermodynamicFormalism",
-   "state": "pr",
-   "pr": 2441,
+   "state": "main",
    "title": "Hyperbolic dynamics and thermodynamic formalism",
    "description": "Builds the theory of uniformly hyperbolic diffeomorphisms and flows on manifolds: hyperbolic sets and Anosov systems, stable and unstable manifolds, local product structure, expansivity and specification. It joins this to the thermodynamic formalism, proving that a Hölder potential on a basic set has exactly one equilibrium state (the theorems of Bowen and of Bowen and Ruelle), the uniqueness of the measure of maximal entropy, and the description of the SRB measure of a hyperbolic attractor of a flow.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2441"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism"
   },
   "IgusaVarietiesAndTorsionConcentration": {
    "folder": "IgusaVarietiesAndTorsionConcentration",
@@ -488,11 +486,10 @@
   },
   "ModularityAndLanglandsExtensionsPartII": {
    "folder": "ModularityAndLanglandsExtensionsPartII",
-   "state": "pr",
-   "pr": 2449,
+   "state": "main",
    "title": "Modularity and Langlands extensions, part II — the proof of symmetric power functoriality",
    "description": "Carries out the proof of symmetric power functoriality for holomorphic modular forms: analytic continuation along eigenvarieties, level raising on unitary groups, automorphy lifting for symmetric powers, and functoriality for tensor products. The final results are the existence of every symmetric power lift of a non-CM newform and the holomorphy of the corresponding symmetric power L-functions.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2449"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularityAndLanglandsExtensionsPartII"
   },
   "MordellLawrenceVenkatesh": {
    "folder": "MordellLawrenceVenkatesh",
@@ -680,11 +677,10 @@
   },
   "SchattenClassesAndSchurMultipliers": {
    "folder": "SchattenClassesAndSchurMultipliers",
-   "state": "pr",
-   "pr": 2421,
+   "state": "main",
    "title": "Schatten classes and Schur multipliers",
    "description": "Builds Schur multipliers on the Schatten classes of L²(Ω, μ) for a σ-finite measure space, from the kernels of Hilbert–Schmidt operators, with their norms and completely bounded norms. Main results include the Grothendieck–Haagerup characterisation, the theorem of Lafforgue and de la Salle that the norm and the completely bounded norm agree on atomless spaces, transference between Fourier and Schur multipliers on ℝⁿ, and the Hörmander–Mikhlin–Schur multiplier theorem.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2421"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchattenClassesAndSchurMultipliers"
   },
   "SchemeAndStackFoundations": {
    "folder": "SchemeAndStackFoundations",
@@ -695,11 +691,10 @@
   },
   "SchrodingerOperatorsAndSpectralTypes": {
    "folder": "SchrodingerOperatorsAndSpectralTypes",
-   "state": "pr",
-   "pr": 2424,
+   "state": "main",
    "title": "Schrödinger operators and spectral types",
    "description": "Defines the absolutely continuous, singular continuous and pure point spectra of a self-adjoint operator and proves criteria for them, including the Kato–Rosenblum theorem on trace-class perturbations. It constructs the self-adjoint Laplace–Beltrami operator of a complete Riemannian manifold (the theorem of Gaffney, Chernoff and Strichartz) with its basic spectral properties, and the Schrödinger operators −Δ + V with bounded real potential on L²(ℝ^{d}), with their self-adjointness, cores and essential spectrum.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2424"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes"
   },
   "SeibergWittenTheory": {
    "folder": "SeibergWittenTheory",
@@ -773,11 +768,10 @@
   },
   "SurfaceGroupCharacterVarieties": {
    "folder": "SurfaceGroupCharacterVarieties",
-   "state": "pr",
-   "pr": 2430,
+   "state": "main",
    "title": "Surface group character varieties",
    "description": "Constructs the outer action of the mapping class group of a punctured surface on its fundamental group, the representation scheme of a finitely generated group, and the character variety of such a group in a real reductive group, the space of reductive representations modulo conjugation. Main results: the character variety is Hausdorff, locally compact and second countable; for complex groups it is homeomorphic to the complex points of the affine quotient; and the mapping class group acts on it by homeomorphisms.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2430"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties"
   },
   "SymplecticGeometry/CotangentLagrangian": {
    "folder": "SymplecticGeometry/CotangentLagrangian",
@@ -816,11 +810,10 @@
   },
   "VirtualFundamentalClassPartII": {
    "folder": "VirtualFundamentalClassPartII",
-   "state": "pr",
-   "pr": 2446,
+   "state": "main",
    "title": "Virtual fundamental classes, part II: integral and non-separated Chow theory of Deligne–Mumford stacks and virtual classes over general bases",
    "description": "Extends the Chow theory of Deligne–Mumford stacks to integral coefficients and to stacks that need not be separated, with the intersection ring of a smooth stack, the comparison with the moduli space, and the degree of the residual gerbe at a closed point. It defines the virtual class without the resolution property, proves deformation invariance of virtual counts, and constructs the perfect obstruction theory of spaces of maps from curves.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2446"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII"
   },
   "WeilConjectures": {
    "folder": "WeilConjectures",
@@ -1451,7 +1444,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr"
+   "status": "main"
   },
   {
    "n": 17,
@@ -2208,7 +2201,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr"
+   "status": "main"
   },
   {
    "n": 40,
@@ -2252,7 +2245,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr",
+   "status": "main",
    "library_verified": true,
    "library_refs": [
     {
@@ -2392,7 +2385,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr",
+   "status": "main",
    "library_verified": true,
    "library_refs": [
     {
@@ -2435,7 +2428,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr",
+   "status": "main",
    "library_verified": true,
    "library_refs": [
     {
@@ -2730,7 +2723,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr",
+   "status": "main",
    "library_verified": true,
    "library_refs": [
     {
@@ -3011,7 +3004,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr"
+   "status": "main"
   },
   {
    "n": 62,
@@ -4172,7 +4165,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr"
+   "status": "main"
   },
   {
    "n": 92,
