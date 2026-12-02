@@ -104,11 +104,11 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 <p class="lede">A list of 100 definitions has been drawn up as what is needed to state the main theorems of recent papers in the Annals of Mathematics. This page says, for each of them, which Tau Ceti roadmap specifies it and where in that roadmap to look. Tau Ceti is a Lean 4 library built on Mathlib; its work is planned in roadmaps, each one a folder holding the mathematical specification of a theory, written in layers.</p>
 <p class="lede">The first view goes through the definitions by area. The second lists every roadmap that appears, with a short description and the definitions it covers. Layer and section names are those of the roadmap texts on the date below.</p>
 <p class="lede">A definition is listed as already formalised only when every part of it has been checked in the source of Tau Ceti or Mathlib; at present none is. Where part of a definition is in the library, a note under it says exactly which part and names the files it was checked in. Such notes are shown only after that check.</p>
-<p class="meta">Data read on 2 December 2026, 06:17 UTC. 100 definitions, 114 roadmaps. Of the statuses below, 6 hold only in part.</p>
+<p class="meta">Data read on 2 December 2026, 15:17 UTC. 100 definitions, 114 roadmaps. Of the statuses below, 6 hold only in part.</p>
 <ul class="counts" aria-label="Definitions by status">
 <li><button type="button" class="s-library" data-status="library" aria-pressed="false" title="Already formalised in tau ceti or in mathlib"><b>0</b> In the library or Mathlib</button></li>
-<li><button type="button" class="s-main" data-status="main" aria-pressed="false" title="Specified in a roadmap that is on the main branch"><b>94</b> On main</button></li>
-<li><button type="button" class="s-pr" data-status="pr" aria-pressed="false" title="Specified in a roadmap that is in an open pull request"><b>3</b> Open pull request</button></li>
+<li><button type="button" class="s-main" data-status="main" aria-pressed="false" title="Specified in a roadmap that is on the main branch"><b>95</b> On main</button></li>
+<li><button type="button" class="s-pr" data-status="pr" aria-pressed="false" title="Specified in a roadmap that is in an open pull request"><b>2</b> Open pull request</button></li>
 <li><button type="button" class="s-planned" data-status="planned" aria-pressed="false" title="Planned on the job board, with no roadmap text yet"><b>0</b> Planned</button></li>
 <li><button type="button" class="s-none" data-status="none" aria-pressed="false" title="No roadmap specifies it"><b>3</b> Not yet planned</button></li>
 </ul>
@@ -372,12 +372,12 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 </ul>
 <p class="small"><a href="https://github.com/TauCetiProject/AnnalsDefinitions/blob/main/census/020.md">Census page for definition 20</a></p>
 </div></article>
-<article class="def" id="d-21" data-status="pr" data-area="1">
-<header><span class="num">21</span><h4>Fppf cohomology with supports in a closed subset</h4><span class="badge s-pr">Open pull request</span></header>
+<article class="def" id="d-21" data-status="main" data-area="1">
+<header><span class="num">21</span><h4>Fppf cohomology with supports in a closed subset</h4><span class="badge s-main">On main</span></header>
 <div class="body">
 <p class="what">For an abelian sheaf F on the fppf site of a scheme X and a closed subset Z, the cohomology of X with supports in Z is given by the derived functors of sections vanishing outside Z; it sits in a long exact sequence with the fppf cohomology of X and of the complement of Z.</p>
 <ul class="entries">
-<li><span class="role defines">Defines</span> <a class="rname" href="https://github.com/TauCetiProject/TauCetiRoadmap/pull/1840">PurityForFlatCohomology</a> <span class="small">(open pull request #1840; <a href="#r-PurityForFlatCohomology">about this roadmap</a>)</span><span class="where">Layer 0, section 0.2: flat cohomology with supports</span><span class="note">section 0.1 defines the punctured spectrum used in the local case</span></li>
+<li><span class="role defines">Defines</span> <a class="rname" href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology">PurityForFlatCohomology</a> <span class="small">(on main; <a href="#r-PurityForFlatCohomology">about this roadmap</a>)</span><span class="where">Layer 0, section 0.2: flat cohomology with supports</span><span class="note">section 0.1 defines the punctured spectrum used in the local case</span></li>
 </ul>
 <p class="lib"><span class="lab">What Tau Ceti has.</span> Tau Ceti has the relative cohomology of a morphism in an arbitrary site, with the long exact sequence of the pair when the morphism is a monomorphism, and cohomology with supports in a closed subset for sheaves on a topological space. Neither is applied there to the fppf site of a scheme. Checked in: <a href="https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/CategoryTheory/Sites/SheafCohomology/Relative.lean">relative cohomology of a morphism in a site</a>; <a href="https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/Topology/Sheaves/SupportedCohomology.lean">cohomology with supports on a topological space</a>.</p>
 <p class="small"><a href="https://github.com/TauCetiProject/AnnalsDefinitions/blob/main/census/021.md">Census page for definition 21</a></p>
@@ -2016,8 +2016,8 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 <div class="covers"><span class="lab">Definitions it covers.</span><ul>
 <li><a href="#d-56">56. Linearized Cauchy–Riemann operator at a J-holomorphic curve</a> <span class="small">(related)</span></li>
 </ul></div></div></article>
-<article class="rm" id="r-PurityForFlatCohomology" data-state="pr" data-areas="1">
-<header><h4 class="rname"><a href="https://github.com/TauCetiProject/TauCetiRoadmap/pull/1840">PurityForFlatCohomology</a></h4><span class="badge s-pr">Open pull request #1840</span></header>
+<article class="rm" id="r-PurityForFlatCohomology" data-state="main" data-areas="1">
+<header><h4 class="rname"><a href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology">PurityForFlatCohomology</a></h4><span class="badge s-main">On main</span></header>
 <div class="body">
 <p class="title">Purity for flat cohomology and the conjectures of Gabber</p>
 <p class="desc">Proves purity for flat cohomology after Česnavičius and Scholze: for a Noetherian local complete intersection and a commutative finite flat group scheme, the fppf cohomology with supports in the closed point vanishes below the dimension. It builds fppf cohomology with supports, and deduces purity for torsors and gerbes, Gabber&#x27;s conjectures on local Picard and Brauer groups, and purity for the Brauer group of regular schemes.</p>

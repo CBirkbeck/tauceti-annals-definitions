@@ -10,8 +10,8 @@
   "footer": [
    "The mapping was compiled by an AI agent from the roadmap texts and checked against them. Each status is a judgement about what a text specifies; the roadmap text is the authority."
   ],
-  "read_at": "2026-12-02T06:17:01Z",
-  "main_commit": "eeba4b621",
+  "read_at": "2026-12-02T15:17:18Z",
+  "main_commit": "fb5680eab",
   "roadmap_repo": "https://github.com/TauCetiProject/TauCetiRoadmap",
   "census_repo": "https://github.com/TauCetiProject/AnnalsDefinitions"
  },
@@ -588,11 +588,10 @@
   },
   "PurityForFlatCohomology": {
    "folder": "PurityForFlatCohomology",
-   "state": "pr",
-   "pr": 1840,
+   "state": "main",
    "title": "Purity for flat cohomology and the conjectures of Gabber",
    "description": "Proves purity for flat cohomology after Česnavičius and Scholze: for a Noetherian local complete intersection and a commutative finite flat group scheme, the fppf cohomology with supports in the closed point vanishes below the dimension. It builds fppf cohomology with supports, and deduces purity for torsors and gerbes, Gabber's conjectures on local Picard and Brauer groups, and purity for the Brauer group of regular schemes.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1840"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology"
   },
   "QuantumFoundations": {
    "folder": "QuantumFoundations",
@@ -1587,7 +1586,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr",
+   "status": "main",
    "library_verified": true,
    "library_refs": [
     {
