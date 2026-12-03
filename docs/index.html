@@ -104,11 +104,11 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 <p class="lede">A list of 100 definitions has been drawn up as what is needed to state the main theorems of recent papers in the Annals of Mathematics. This page says, for each of them, which Tau Ceti roadmap specifies it and where in that roadmap to look. Tau Ceti is a Lean 4 library built on Mathlib; its work is planned in roadmaps, each one a folder holding the mathematical specification of a theory, written in layers.</p>
 <p class="lede">The first view goes through the definitions by area. The second lists every roadmap that appears, with a short description and the definitions it covers. Layer and section names are those of the roadmap texts on the date below.</p>
 <p class="lede">A definition is listed as already formalised only when every part of it has been checked in the source of Tau Ceti or Mathlib; at present none is. Where part of a definition is in the library, a note under it says exactly which part and names the files it was checked in. Such notes are shown only after that check.</p>
-<p class="meta">Data read on 2 December 2026, 15:17 UTC. 100 definitions, 114 roadmaps. Of the statuses below, 6 hold only in part.</p>
+<p class="meta">Data read on 3 December 2026, 00:17 UTC. 100 definitions, 114 roadmaps. Of the statuses below, 6 hold only in part.</p>
 <ul class="counts" aria-label="Definitions by status">
 <li><button type="button" class="s-library" data-status="library" aria-pressed="false" title="Already formalised in tau ceti or in mathlib"><b>0</b> In the library or Mathlib</button></li>
-<li><button type="button" class="s-main" data-status="main" aria-pressed="false" title="Specified in a roadmap that is on the main branch"><b>95</b> On main</button></li>
-<li><button type="button" class="s-pr" data-status="pr" aria-pressed="false" title="Specified in a roadmap that is in an open pull request"><b>2</b> Open pull request</button></li>
+<li><button type="button" class="s-main" data-status="main" aria-pressed="false" title="Specified in a roadmap that is on the main branch"><b>96</b> On main</button></li>
+<li><button type="button" class="s-pr" data-status="pr" aria-pressed="false" title="Specified in a roadmap that is in an open pull request"><b>1</b> Open pull request</button></li>
 <li><button type="button" class="s-planned" data-status="planned" aria-pressed="false" title="Planned on the job board, with no roadmap text yet"><b>0</b> Planned</button></li>
 <li><button type="button" class="s-none" data-status="none" aria-pressed="false" title="No roadmap specifies it"><b>3</b> Not yet planned</button></li>
 </ul>
@@ -1283,12 +1283,12 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 <p class="lib"><span class="lab">What Tau Ceti has.</span> Tau Ceti has, for the relation symbols of a language, the space of structures on ℕ with its product topology, which is Polish when the language is countable; the permutation group of ℕ as a Polish group; its action on structures by relabelling; and isomorphism as the orbit relation of this action. Function symbols are not interpreted in this space. Checked in: <a href="https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/ModelTheory/RelationalConfiguration/Basic.lean">structures on a set, relation by relation</a>; <a href="https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/ModelTheory/RelationalConfiguration/Topology.lean">the Polish topology on structures</a>; <a href="https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/Topology/Algebra/Group/Perm.lean">the permutation group as a Polish group</a>; <a href="https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/ModelTheory/RelationalConfiguration/Isomorphism.lean">isomorphism as the orbit relation</a>.</p>
 <p class="small"><a href="https://github.com/TauCetiProject/AnnalsDefinitions/blob/main/census/098.md">Census page for definition 98</a></p>
 </div></article>
-<article class="def" id="d-99" data-status="pr" data-area="5">
-<header><span class="num">99</span><h4>Scaling limit of lattice φ<sup>4</sup> fields (reachable random field)</h4><span class="badge s-pr">Open pull request</span></header>
+<article class="def" id="d-99" data-status="main" data-area="5">
+<header><span class="num">99</span><h4>Scaling limit of lattice φ<sup>4</sup> fields (reachable random field)</h4><span class="badge s-main">On main</span></header>
 <div class="body">
 <p class="what">A random field on ℝ<sup>d</sup> is reachable if its finite-dimensional distributions are limits of those of rescaled lattice fields, smeared against test functions, under finite-volume φ⁴ or Ising measures, as the volume and then the scale tend to infinity.</p>
 <ul class="entries">
-<li><span class="role defines">Defines</span> <a class="rname" href="https://github.com/TauCetiProject/TauCetiRoadmap/pull/2432">ConstructiveFieldTheoryPhi4</a> <span class="small">(open pull request #2432; <a href="#r-ConstructiveFieldTheoryPhi4">about this roadmap</a>)</span><span class="where">Layer 7 (reachable random fields), section 7.1 (the rescaled lattice field) and section 7.2 (reachability)</span><span class="note">the lattice measures are Layers 0 and 1; random fields and Schwinger functions are Layer 6</span></li>
+<li><span class="role defines">Defines</span> <a class="rname" href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4">ConstructiveFieldTheoryPhi4</a> <span class="small">(on main; <a href="#r-ConstructiveFieldTheoryPhi4">about this roadmap</a>)</span><span class="where">Layer 7 (reachable random fields), section 7.1 (the rescaled lattice field) and section 7.2 (reachability)</span><span class="note">the lattice measures are Layers 0 and 1; random fields and Schwinger functions are Layer 6</span></li>
 </ul>
 <p class="small"><a href="https://github.com/TauCetiProject/AnnalsDefinitions/blob/main/census/099.md">Census page for definition 99</a></p>
 </div></article>
@@ -1574,8 +1574,8 @@ footer{color:var(--muted);font-size:.88rem;padding:1.5rem 0 3rem}
 <li><a href="#d-35">35. Absolutely continuous spectrum of a self-adjoint operator</a> <span class="small">(uses)</span></li>
 <li><a href="#d-40">40. The Laplace–Beltrami operator on L<sup>2</sup> of a complete Riemannian manifold</a> <span class="small">(defines in part)</span></li>
 </ul></div></div></article>
-<article class="rm" id="r-ConstructiveFieldTheoryPhi4" data-state="pr" data-areas="5">
-<header><h4 class="rname"><a href="https://github.com/TauCetiProject/TauCetiRoadmap/pull/2432">ConstructiveFieldTheoryPhi4</a></h4><span class="badge s-pr">Open pull request #2432</span></header>
+<article class="rm" id="r-ConstructiveFieldTheoryPhi4" data-state="main" data-areas="5">
+<header><h4 class="rname"><a href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4">ConstructiveFieldTheoryPhi4</a></h4><span class="badge s-main">On main</span></header>
 <div class="body">
 <p class="title">Constructive scalar field theory on the lattice — φ⁴, Ising and their scaling limits</p>
 <p class="desc">Builds the lattice side of Euclidean scalar field theory: single-site measures of φ⁴ and Ising type, finite-volume Gibbs measures, the Griffiths–Simon class and the classical correlation inequalities. It constructs the infinite-volume state, proves reflection positivity and the infrared bound, and defines the random fields reachable as scaling limits of lattice systems, showing that the Gaussian free field is one of them.</p>

@@ -10,8 +10,8 @@
   "footer": [
    "The mapping was compiled by an AI agent from the roadmap texts and checked against them. Each status is a judgement about what a text specifies; the roadmap text is the authority."
   ],
-  "read_at": "2026-12-02T15:17:18Z",
-  "main_commit": "fb5680eab",
+  "read_at": "2026-12-03T00:17:06Z",
+  "main_commit": "872969c9b",
   "roadmap_repo": "https://github.com/TauCetiProject/TauCetiRoadmap",
   "census_repo": "https://github.com/TauCetiProject/AnnalsDefinitions"
  },
@@ -230,11 +230,10 @@
   },
   "ConstructiveFieldTheoryPhi4": {
    "folder": "ConstructiveFieldTheoryPhi4",
-   "state": "pr",
-   "pr": 2432,
+   "state": "main",
    "title": "Constructive scalar field theory on the lattice — φ⁴, Ising and their scaling limits",
    "description": "Builds the lattice side of Euclidean scalar field theory: single-site measures of φ⁴ and Ising type, finite-volume Gibbs measures, the Griffiths–Simon class and the classical correlation inequalities. It constructs the infinite-volume state, proves reflection positivity and the infrared bound, and defines the random fields reachable as scaling limits of lattice systems, showing that the Gaussian free field is one of them.",
-   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/2432"
+   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4"
   },
   "CountableStructureSpaces": {
    "folder": "CountableStructureSpaces",
@@ -4454,7 +4453,7 @@
     }
    ],
    "in_part": false,
-   "status": "pr"
+   "status": "main"
   },
   {
    "n": 100,
